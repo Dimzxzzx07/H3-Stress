@@ -1,0 +1,59 @@
+{
+  "name": "h3-stress",
+  "version": "1.0.1",
+  "description": "HTTP/3 load tester with multi-stream, datagram stress, and connection migration",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "h3-stress": "./dist/bin/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "start": "node dist/bin/cli.js",
+    "dev": "NODE_ENV=development ts-node bin/cli.ts",
+    "test": "NODE_ENV=development ts-node test/engine.test.ts",
+    "test:migration": "NODE_ENV=development ts-node test/migration.test.ts",
+    "example": "NODE_ENV=development ts-node examples/basic.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dimzxzzx07/H3-Stress.git"
+  },
+  "keywords": [
+    "http3",
+    "quic",
+    "webtransport",
+    "load-testing",
+    "datagram",
+    "stress-test"
+  ],
+  "author": "Dimzxzzx07",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Dimzxzzx07/H3-Stress/issues"
+  },
+  "homepage": "https://github.com/Dimzxzzx07/H3-Stress#readme",
+  "dependencies": {
+    "@fails-components/webtransport": "^1.2.0",
+    "yargs": "^17.7.2",
+    "chalk": "^4.1.2",
+    "hdr-histogram-js": "^2.0.3",
+    "cli-progress": "^3.12.0",
+    "cli-table3": "^0.6.3",
+    "pidusage": "^3.0.2",
+    "systeminformation": "^5.21.22",
+    "events": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/yargs": "^17.0.0",
+    "@types/pidusage": "^2.0.5",
+    "typescript": "^5.0.0",
+    "ts-node": "^10.9.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

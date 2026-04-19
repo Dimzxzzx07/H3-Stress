@@ -1,0 +1,8 @@
+{
+  "concurrency": 5000,
+  "streamsPerConnection": 100,
+  "datagramRate": 10000,
+  "enableMigration": true,
+  "workerCount": 8,
+  "duration": 60
+}
